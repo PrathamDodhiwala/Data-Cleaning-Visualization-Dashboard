@@ -42,13 +42,13 @@ data-cleaning-dashboard/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/data-cleaning-dashboard.git
+git clone https://github.com/PrathamDodhiwala/Data-Cleaning-Visualization-Dashboard.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd data-cleaning-dashboard
+cd Data-Cleaning-Visualization-Dashboard
 ```
 
 ### 3. Install Required Libraries
